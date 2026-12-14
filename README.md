@@ -1,6 +1,26 @@
 <div align="center">
 <img width="100%" src="assets/orbit.svg" alt="Wangs · Orbital 1021 — I build little worlds you can touch.">
-<br><br>
+</div>
+
+<details>
+<summary><strong>🎛️　空间站控制台 · Orbit Studio</strong>　┊　展开试色 · Preview</summary>
+<br>
+<details>
+<summary>🟣 星云 · Nebula　 /　0.5×</summary>
+<img width="100%" src="assets/nebula.svg" alt="🟣 星云 · Nebula">
+</details>
+<details>
+<summary>🟢 极光 · Aurora　 /　2×</summary>
+<img width="100%" src="assets/aurora.svg" alt="🟢 极光 · Aurora">
+</details>
+<details>
+<summary>🟠 日落 · Sunset　 /　静止 · Still</summary>
+<img width="100%" src="assets/sunset.svg" alt="🟠 日落 · Sunset">
+</details>
+</details>
+
+<div align="center">
+<br>
 <img width="56" height="56" src="https://avatars.githubusercontent.com/u/368815057?v=4&amp;s=160" alt="Wangs">
 <p><strong>你好，我是 Wangs。欢迎登上 1021 号空间站。</strong><br>
 Hi, I’m Wangs. Welcome aboard Station 1021.</p>
