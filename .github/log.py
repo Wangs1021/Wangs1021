@@ -15,7 +15,9 @@ def render(days, today):
     for i,v in enumerate(values):
         color = ['#202f4c','#385693','#577de3','#58cded','#7affdf'][min(4,v)]
         svg.append(f'<rect x="{248+i//7*26}" y="{56+i%7*21}" width="21" height="16" rx="4" fill="{color}"/>')
-    svg.append('''<g class="scan"><path d="M248 51v153" stroke="#adfaff" opacity=".55"/><circle cx="248" cy="204" r="3" fill="#acffff"/></g></svg>''')
+    svg.append('''<g class="scan"><path d="M248 51v153" stroke="#adfaff" opacity=".55"/><circle cx="248" cy="204" r="3" fill="#acffff"/></g><style id="day">@media(prefers-color-scheme:light){rect[rx="16"]{fill:#eff6ff}text{fill:#263b61!important}text[y="95"]{fill:#00647a!important}
+rect[fill="#202f4c"]{fill:#d2e2f7}rect[fill="#385693"]{fill:#83c9ee}rect[fill="#577de3"]{fill:#439bdb}
+rect[fill="#58cded"]{fill:#2565bd}rect[fill="#7affdf"]{fill:#47389c}.scan path{stroke:#165cc2}.scan circle{fill:#006681}}</style></svg>''')
     Path('assets/log.svg').write_text('\n'.join(svg),encoding='utf8')
 
 if __name__ == '__main__':
