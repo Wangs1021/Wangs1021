@@ -1854,4 +1854,10 @@
 <circle cx="73.9" cy="208.7" r="1.8" fill="#ffda91"/>
 <circle cx="61.7" cy="209.5" r="1.8" fill="#ffda91"/>
 <circle cx="48.6" cy="210.2" r="1.8" fill="#ffda91"/>
-<g class="pulse"><circle cy="26" r="44" fill="url(#glow)"/><path d="M0 5L4 22 18 26 4 30 0 47 -4 30 -18 26 -4 22Z" fill="#fff1bc"/></g></g></svg>
+<g class="pulse"><circle cy="26" r="44" fill="url(#glow)"/><path d="M0 5L4 22 18 26 4 30 0 47 -4 30 -18 26 -4 22Z" fill="#fff1bc"/></g></g><style id="day">@media(prefers-color-scheme:light){#sky stop:first-child{stop-color:#accdfc}#sky stop:nth-child(2){stop-color:#dfedff}#sky stop:last-child{stop-color:#f1f8ff}
+text{fill:#172c55!important}text[y="290"],text[y="161"]{fill:#385279!important}text[y="367"],text[y="55"]{fill:#00677a!important}
+circle[fill="#cefaff"],.spark,.meteor{fill:#4162b2}
+text[y="211"]{fill:#94440b!important}
+circle[fill="#47dabe"],circle[fill="#72eabf"]{fill:#006673}circle[fill="#149b98"]{fill:#123f66}
+circle[fill="#ffdc88"],circle[fill="#ffda91"]{fill:#b9570b}circle[fill="#ddffff"]{fill:#2853b3}
+ellipse{stroke:#477da4}path[fill="#fff1bc"]{fill:#ffc341;stroke:#ae5506}}</style></svg>

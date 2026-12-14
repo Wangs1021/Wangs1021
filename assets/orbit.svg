@@ -741,4 +741,10 @@
 <text x="58" y="227" style="font: bold 145px Arial,sans-serif;letter-spacing:-6px;fill:#f4f9ff">Wangs</text>
 <text x="68" y="290" style="font: 29px Arial,sans-serif;fill:#bcd0eb">I build little worlds you can touch.</text>
 <circle cx="74" cy="361" r="6" fill="#68ffdc" class="pulse"/><text x="93" y="367" style="fill:#7aefec" font-size="17" letter-spacing="3">ONLINE</text>
-<path d="M207 361h129" stroke="#415173"/><text x="354" y="367" font-size="17" letter-spacing="2">@Wangs1021</text></svg>
+<path d="M207 361h129" stroke="#415173"/><text x="354" y="367" font-size="17" letter-spacing="2">@Wangs1021</text><style id="day">@media(prefers-color-scheme:light){#sky stop:first-child{stop-color:#accdfc}#sky stop:nth-child(2){stop-color:#dfedff}#sky stop:last-child{stop-color:#f1f8ff}
+text{fill:#172c55!important}text[y="290"],text[y="161"]{fill:#385279!important}text[y="367"],text[y="55"]{fill:#00677a!important}
+circle[fill="#cefaff"],.spark,.meteor{fill:#4162b2}
+path[stroke="#78f2ff"]{stroke:#165cc2}circle[fill="#68ffdc"]{fill:#00806f}g[stroke="#7dd7ff"]{stroke:#4166b1}
+path[stroke="#82adfa"],path[stroke="#90faff"]{stroke:#3b55b5}path[stroke="#395788"]{stroke:#344288}
+path[stroke="#6df6ff"]{stroke:#1397bc}path[stroke="#a89fff"]{stroke:#7859b6}path[stroke="#a9edff"]{stroke:#274d9c}
+#shade stop:first-child{stop-color:#1a285a}#shade stop:nth-child(2){stop-color:#22377b}}</style></svg>
