@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222">
     <rect width="960" height="222" rx="16" fill="#0b1529"/>
     <style>text{font-family:Consolas,monospace;fill:#cbdef2;font-size:18px}.scan{animation:sweep 14s linear infinite}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(675px)}}@media(prefers-reduced-motion:reduce){.scan{display:none}}</style>
-    <text x="36" y="95" style="font-size:60px;fill:#83f6ec">8</text>
+    <text x="36" y="95" style="font-size:60px;fill:#83f6ec">12</text>
     <text x="38" y="127">CONTRIBUTIONS</text><text x="38" y="169" style="fill:#8ea6ca">1 ACTIVE DAY</text>
     <text x="248" y="38">2026-06-21</text><text x="923" y="38" text-anchor="end">2026-12-14</text>
 <rect x="248" y="56" width="21" height="16" rx="4" fill="#202f4c"/>
