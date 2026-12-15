@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" width="1200" height="426"><!--orbit-settings:{"motion":true,"probe":true,"spark":true,"color":1}--><g id="orbit-colors" style="filter:hue-rotate(62deg)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" width="1200" height="426"><!--orbit-settings:{"motion":true,"probe":false,"spark":true,"color":1}--><g id="orbit-colors" style="filter:hue-rotate(62deg)">
  <defs>
  <radialGradient id="sky" cx="74%" cy="30%" r="73%"><stop stop-color="#193762"/><stop offset=".56" stop-color="#101733"/><stop offset="1" stop-color="#060d1c"/></radialGradient>
  <radialGradient id="shade" cx="67%" cy="73%" r="77%"><stop stop-color="#04091d" stop-opacity=".99"/><stop offset=".56" stop-color="#07102e" stop-opacity=".88"/><stop offset=".86" stop-color="#394dea" stop-opacity=".24"/><stop offset=".97" stop-color="#62e8ff" stop-opacity=".68"/><stop offset="1" stop-color="#efffff"/></radialGradient>
@@ -747,4 +747,4 @@ circle[fill="#cefaff"],.spark,.meteor{fill:#4162b2}
 path[stroke="#78f2ff"]{stroke:#165cc2}circle[fill="#68ffdc"]{fill:#00806f}g[stroke="#7dd7ff"]{stroke:#4166b1}
 path[stroke="#82adfa"],path[stroke="#90faff"]{stroke:#3b55b5}path[stroke="#395788"]{stroke:#344288}
 path[stroke="#6df6ff"]{stroke:#1397bc}path[stroke="#a89fff"]{stroke:#7859b6}path[stroke="#a9edff"]{stroke:#274d9c}
-#shade stop:first-child{stop-color:#1a285a}#shade stop:nth-child(2){stop-color:#22377b}}</style></g><style id="orbit-switches"></style></svg>
+#shade stop:first-child{stop-color:#1a285a}#shade stop:nth-child(2){stop-color:#22377b}}</style></g><style id="orbit-switches">.probe{display:none!important}.rotor{animation:none!important}</style></svg>
