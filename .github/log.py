@@ -6,7 +6,7 @@ def render(days, today):
     first = today - timedelta(days=175 + (today.weekday()+1)%7)
     values = [days.get((first+timedelta(days=i)).isoformat(),0) for i in range((today-first).days+1)]
     active = sum(v>0 for v in values)
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222"><!--orbit-settings:{{"motion":true,"probe":true,"spark":true,"color":0}}--><g id="orbit-colors" style="filter:hue-rotate(0deg)">
+    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222"><!--orbit-settings:{{"motion":true,"probe":true,"spark":true,"color":1}}--><g id="orbit-colors" style="filter:hue-rotate(62deg)">
     <rect width="960" height="222" rx="16" fill="#0b1529"/>
     <style>text{{font-family:Consolas,monospace;fill:#cbdef2;font-size:18px}}.scan{{animation:sweep 14s linear infinite}}@keyframes sweep{{from{{transform:translateX(0)}}to{{transform:translateX(675px)}}}}@media(prefers-reduced-motion:reduce){{.scan{{display:none}}}}</style>
     <text x="36" y="95" style="font-size:60px;fill:#83f6ec">{sum(values)}</text>
